@@ -1,9 +1,9 @@
 {
-  "geode": "5.7.1",
+  "geode": "6.1.0",
   "gd": {
     "win": "*",
     "mac": "*",
-    "android": "*",
+    "android": "2.2091",
     "ios": "*"
   },
   "id": "soyriper.smart_auto_checkpoint",
