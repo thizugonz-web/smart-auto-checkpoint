@@ -19,8 +19,8 @@ class $modify(FastAutoCheckpointPlayLayer, PlayLayer) {
         int m_lastVehicleType = 0; // 0: Cubo, 1: Nave, 2: Ball, 3: UFO, 4: Wave, 5: Robot, 6: Spider, 7: Swing
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) {
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) {
             return false;
         }
 
